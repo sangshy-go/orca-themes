@@ -1,21 +1,45 @@
 # Orca Themes
 
-**Themes for Orca** 是 Orca Themes 项目的单包显示名，插件 ID 为 `shoreline-eight`。独立维护，非 Orca 官方产品。适用于 Orca 1.4.324 及以上，八套浅色插画、界面、编辑器语法和终端色板均在本地，无运行代码和额外权限。
+给 Orca 换上八套浅色插画主题，包含界面、编辑器和终端配色。插件里显示为 **Themes for Orca**。非官方作品，纯数据，无运行代码。适用 Orca 1.4.324 及以上。
 
-## 启用前先备份
+## 复制给 AI 安装
 
-**先在「设置 → 外观」截图或抄下明暗模式、浅色应用主题、深浅终端主题、是否单独使用浅色终端、两槽自定义颜色值和背景不透明度。** 若改过本地文件，另存整个来源目录。首次启用或整包「使用」可能立即套用第一款、由深转浅、开启单独浅色终端并清空浅色颜色覆盖。想保留覆盖，请先备份再试。
+打开 Orca，把下面这段发给能操作本机终端的 AI 即可。安装会自动启用，保留当前配色。
 
-## 选一种来源安装
+```text
+请在本机安装 https://github.com/sangshy-go/orca-themes
+先查 orca plugin list --json，已有 shoreline-eight 或 shoreline-card-* 就只报告现状。
+没有才执行 orca plugin install sangshy-go/orca-themes --json
+再查列表，确认 sangshy-go.shoreline-eight 已启用（idle）并报告版本。遇审批就停，不改外观。
+```
 
-- **本地 ZIP**　解压到固定位置。在「插件 → 添加插件 → 从文件夹…」选含 `orca-plugin.json` 的目录，核对来源、版本和纯数据权限后安装并启用。不要选 ZIP。Mac 可用 ⌥⌘C 复制路径。
-- **Git**　仅在维护者公开发布后，用「从 Git URL…」填入经核实的单包仓库地址，核对所有者、版本和内容再启用。Git 的键为 `<owner>.shoreline-eight`，本地为 `local.shoreline-eight`。两者分别安装，不会原地互转。兼容八卡版「Orca Themes · 款式名」只作本地分发，不参与社区收录，也不自动迁移。建议只选一种。
+**想马上看图？** 先[备份外观和终端自定义色值](#换肤前先备份)。打开「插件 → 已安装 → Themes for Orca」，在卡片上点 **使用** 套用第一款。到「设置 → 外观」搜索「背景不透明度」，把默认的 **1** 改为 **0.65** 并回车，打开单独的终端看插画。
+
+## 也可以自己运行一条命令
+
+仅限首次安装。已装本地单包或八卡版时请跳过，Git 版会另外装一份。打开 Orca，在本机终端运行下面的命令。
+
+```sh
+orca plugin install sangshy-go/orca-themes
+```
+
+Mac 提示找不到 `orca` 时，可直接用官方应用内的命令。
+
+```sh
+/Applications/Orca.app/Contents/Resources/bin/orca plugin install sangshy-go/orca-themes
+```
+
+用 `orca plugin list --json` 核对。当前版本为 **1.5.2**，来源应为 `github.com/sangshy-go/orca-themes`。纯数据插件显示 `idle` 表示已启用，`disabled` 表示已关闭。若插件功能已关闭，请先在 Orca 设置里开启。安装成功后仍由你选择主题和不透明度。
+
+## 换肤前先备份
+
+在「设置 → 外观」截图或记下明暗模式、浅色应用主题、深浅终端主题、是否单独使用浅色终端、两槽自定义颜色值和背景不透明度。若改过本地文件，另存整个来源目录。**在界面启用或点整包「使用」可能切到浅色、开启单独浅色终端并清空浅色颜色覆盖。**
 
 ![八款浅色主题编号索引](cover.jpg)
 
 ## 以 08 边牧为例
 
-在「插件 → 已安装」搜 **Themes for Orca**，打开详情。「立即使用」中的两个同名按钮各改一项。
+在「插件 → 已安装」搜 **Themes for Orca**，打开详情。先确认当前为浅色。「立即使用」中的两个同名按钮各改一项。
 
 | 第一步 · 双色方块 | 第二步 · 终端图标 |
 | --- | --- |
@@ -23,7 +47,16 @@
 
 只想换图可停在第一步。整包「使用」取首项，分项按钮没有同等的即时撤销。要让编辑器跟随，在浅色编辑器主题选「与应用主题相同」，侧栏选默认。
 
-**看不到图时**，确认当前为浅色，打开单独的终端，在「设置 → 外观」把「背景不透明度」从默认 1 调到建议值 **0.65** 并回车。减少视觉效果会隐藏图片，可保留此偏好。聊天遮罩至少 0.8，同标签与终端分屏的聊天、侧栏和编辑器保持实色。主题 JSON 的 opacity 仅调图片层。文字偏淡时可提高不透明度。
+**看不到图时**，检查浅色模式、背景不透明度和单独的终端。减少视觉效果会隐藏图片，可保留此偏好。聊天遮罩至少 0.8，同标签与终端分屏的聊天、侧栏和编辑器保持实色。主题 JSON 的 opacity 仅调图片层。文字偏淡时可提高不透明度。
+
+## 不用终端的安装方式
+
+先按上文备份，再从「插件 → 添加插件」选择一种来源，核对来源和版本后安装、启用。
+
+- **从 Git URL…**　粘贴 `https://github.com/sangshy-go/orca-themes.git`。默认安装最新版标签。要固定版本，可粘贴 [v1.5.2 发布页](https://github.com/sangshy-go/orca-themes/releases/tag/v1.5.2)的地址。
+- **从文件夹…**　[下载单包 ZIP](https://github.com/sangshy-go/orca-themes/releases/download/v1.5.2/Orca-Themes-plugin-1.5.2.zip)，解压到固定位置，选择含 `orca-plugin.json` 的目录。不要选 ZIP。Mac 可用 ⌥⌘C 复制路径。
+
+Git 版的键为 `sangshy-go.shoreline-eight`，本地单包为 `local.shoreline-eight`。兼容八卡版「Orca Themes · 款式名」仅供本地分发，不参与社区收录。它们不会自动互转，建议只装一种。
 
 ## 升级、恢复与卸载
 
