@@ -1,0 +1,102 @@
+{
+  "manifestVersion": 2,
+  "id": "shoreline-eight",
+  "name": "Themes for Orca",
+  "version": "1.5.2",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.324"
+  },
+  "execution": "data",
+  "description": "Orca Themes 非官方作品。启用前备份外观和终端色值，换色板会清除浅色覆盖。先选界面再选同号终端，浅色背景不透明度建议 0.65。",
+  "cover": {
+    "path": "cover.jpg",
+    "alt": "01 晴雪城楼、02 烟雨江南、03 海风花野、04 圣诞、05 元旦、06 春节、07 羊羊羊、08 边牧"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "shoreline-snowfall",
+        "title": "01 晴雪城楼",
+        "path": "themes/snowfall.json"
+      },
+      {
+        "id": "shoreline-jiangnan",
+        "title": "02 烟雨江南",
+        "path": "themes/jiangnan.json"
+      },
+      {
+        "id": "shoreline-meadow",
+        "title": "03 海风花野",
+        "path": "themes/meadow.json"
+      },
+      {
+        "id": "shoreline-christmas",
+        "title": "04 圣诞",
+        "path": "themes/christmas.json"
+      },
+      {
+        "id": "shoreline-newyear",
+        "title": "05 元旦",
+        "path": "themes/newyear.json"
+      },
+      {
+        "id": "shoreline-spring",
+        "title": "06 春节",
+        "path": "themes/spring.json"
+      },
+      {
+        "id": "shoreline-sheep",
+        "title": "07 羊羊羊",
+        "path": "themes/sheep.json"
+      },
+      {
+        "id": "shoreline-collie",
+        "title": "08 边牧",
+        "path": "themes/collie.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "shoreline-snowfall-ansi",
+        "title": "01 晴雪城楼",
+        "path": "themes/snowfall-terminal.json"
+      },
+      {
+        "id": "shoreline-jiangnan-ansi",
+        "title": "02 烟雨江南",
+        "path": "themes/jiangnan-terminal.json"
+      },
+      {
+        "id": "shoreline-meadow-ansi",
+        "title": "03 海风花野",
+        "path": "themes/meadow-terminal.json"
+      },
+      {
+        "id": "shoreline-christmas-ansi",
+        "title": "04 圣诞",
+        "path": "themes/christmas-terminal.json"
+      },
+      {
+        "id": "shoreline-newyear-ansi",
+        "title": "05 元旦",
+        "path": "themes/newyear-terminal.json"
+      },
+      {
+        "id": "shoreline-spring-ansi",
+        "title": "06 春节",
+        "path": "themes/spring-terminal.json"
+      },
+      {
+        "id": "shoreline-sheep-ansi",
+        "title": "07 羊羊羊",
+        "path": "themes/sheep-terminal.json"
+      },
+      {
+        "id": "shoreline-collie-ansi",
+        "title": "08 边牧",
+        "path": "themes/collie-terminal.json"
+      }
+    ]
+  }
+}
