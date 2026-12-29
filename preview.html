@@ -39,7 +39,7 @@ footer{padding-inline:0;margin-top:12px;border-top:1px solid #dce3e3;color:#4963
 <p id="hint"></p>
 <details><summary></summary><p id="setup"></p><p id="restore"></p></details>
 <section></section>
-<footer><span id="note"></span><span>MIT　·　1.6.0</span></footer>
+<footer><span id="note"></span><span>MIT　·　1.6.1</span></footer>
 </main>
 <dialog><img alt=""><figcaption><b></b><button id="close"></button></figcaption></dialog>
 <script>
@@ -70,7 +70,7 @@ function render(){
   q('#lang').lang=zh?'en':'zh-CN'
   q('#opacity').textContent=zh?'首次显图 · 浅色模式下，若背景不透明度为 1，请在设置中搜索「背景不透明度」，输入 0.65 并按回车。':'First wallpaper · In light mode, if Background Opacity is 1, search Settings for Background Opacity, enter 0.65 and press Enter.'
   q('summary').textContent=zh?"安装与恢复":"Install and restore"
-  q('#setup').textContent=zh?"先备份外观设置。解压 main 压缩包，在插件 → 添加插件 → 从文件夹选择 orca-themes-main，启用 Themes for Orca。配套终端色板可另选 optional/terminal-colors 安装。更换旧版前请先读安装说明。":"Save your appearance settings first. Extract the main ZIP. In Plugins → Add plugin → From folder, select orca-themes-main and enable Themes for Orca. Install optional/terminal-colors separately only if you want matching terminal colors. See the README before replacing an existing copy."
+  q('#setup').textContent=zh?"先备份外观设置。解压主题主包，在插件 → 添加插件 → 从文件夹选择 Orca-Themes-plugin-1.6.1，启用 Themes for Orca。终端色板可另下载 Orca-Terminal-Colors-1.6.1 解压安装。更换旧版前请先读安装说明。":"Save your appearance settings first. Extract the themes ZIP. In Plugins → Add plugin → From folder, select Orca-Themes-plugin-1.6.1 and enable Themes for Orca. Download and install Orca-Terminal-Colors-1.6.1 separately only if you want matching terminal colors. See the README before replacing an existing copy."
   q('#restore').textContent=zh?"换色板可能清除自定义颜色。恢复时先还原应用和终端主题，再还原自定义色、匹配开关、模式与不透明度。":"A palette change may clear custom colors. To undo, restore your app and terminal themes first, then custom colors, matching, mode and opacity."
   q('#hint').textContent=zh?"点图查看原画。请在 Themes for Orca 详情中选择对应的英文名，用独立终端查看效果。开启减少视觉效果时会隐藏壁纸。":"Select a scene to see the full wallpaper. In Orca, choose its name under Themes for Orca. Check a standalone terminal with Reduced effects off."
   q('#note').textContent=zh?"17 款浅色主题 · 本页预览不会更改 Orca 设置。":"17 light themes · This gallery leaves Orca settings untouched."

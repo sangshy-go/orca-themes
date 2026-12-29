@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "shoreline-palettes",
   "name": "Terminal Colors for Orca",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.324"

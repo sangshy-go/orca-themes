@@ -4,7 +4,7 @@
 
 Bring a sunlit arcade, a quiet record room or a pair of meadow collies to Orca. Each of the **17 light themes** pairs an original wallpaper with matching tabs, sidebars and syntax colors. Pick a scene with one click and keep your terminal palette.
 
-**[Download 17 themes](https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip)** · [Gallery](#gallery) · [Install](#install) · [AI setup](#ai-setup) · [Optional terminal colors](optional/terminal-colors/README.md)
+**[Download 17 themes](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Themes-plugin-1.6.1.zip)** · [Gallery](#gallery) · [Install](#install) · [AI setup](#ai-setup) · [Optional terminal colors](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Terminal-Colors-1.6.1.zip)
 
 ![Arcade Days in Orca with a turquoise sidebar, a sunlit arcade cabinet and a working terminal](docs/arcade-days.jpg)
 
@@ -12,17 +12,10 @@ Bring a sunlit arcade, a quiet record room or a pair of meadow collies to Orca. 
 
 ## Install
 
-The [main ZIP](https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip) contains both plugins. Install the root folder for wallpapers. The [terminal palettes](optional/terminal-colors/README.md) are a separate choice.
+**1.6.1** · [Themes](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Themes-plugin-1.6.1.zip) · [Optional terminal palettes](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Terminal-Colors-1.6.1.zip) · [Offline gallery](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Themes-preview-1.6.1.html) · [SHA-256](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/SHA256SUMS)
 
-| Folder in the ZIP | What you get |
-| --- | --- |
-| `orca-themes-main` | **Themes for Orca** · 17 wallpapers and interface themes |
-| `orca-themes-main/optional/terminal-colors` | **Terminal Colors for Orca** · 17 optional palettes |
-
-Both editions use **1.6.0**. GitHub `main` has 17 themes. The community catalog and the [v1.6.0 release](https://github.com/sangshy-go/orca-themes/releases/tag/v1.6.0) have 12. An unqualified Git install follows the tag. Switching editions is manual.
-
-1. Already have Orca Themes? Follow [Switch editions](#switch-editions) first. Save your appearance settings before applying a theme.
-2. Extract the ZIP to a permanent location. In **Plugins → Add plugin → From folder**, choose **orca-themes-main**, the folder containing the top-level `orca-plugin.json`. Enable **Themes for Orca**.
+1. Save your appearance settings. Already installed? Read [Switch editions](#switch-editions) before updating.
+2. In Plugins, find **Themes for Orca** by **sangshy-go** and check for **1.6.1**. Install it there or extract the themes ZIP to a permanent location and use **Plugins → Add plugin → From folder**. Select **Orca-Themes-plugin-1.6.1**, the folder containing `orca-plugin.json`. Choose one source and enable the plugin.
 3. Open the plugin details and click a scene such as **Golden Collie**. Use **Light** mode or **System** with a light desktop.
 4. Search Settings for **Background Opacity**. At **1** the wallpaper is hidden. Type **0.65** and **press Enter**. Check a standalone terminal. Keep a lower value if you already like it.
 
@@ -58,25 +51,27 @@ Open a picture for the full wallpaper. For an offline gallery, open `preview.htm
 
 ## Optional terminal colors
 
-Keep your current palette or install [Terminal Colors for Orca](optional/terminal-colors/README.md) from the same ZIP. Select the palette by name in its own plugin details. You can pair **Fuji Dawn** with **Coast Run** or use the same name for both. Save custom terminal colors first. Selecting a palette can clear them.
+Keep your current palette or install [Terminal Colors for Orca](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Terminal-Colors-1.6.1.zip) from its own ZIP. Extract it and select **Orca-Terminal-Colors-1.6.1** via **From folder**. Select the palette by name in its own plugin details. You can pair **Fuji Dawn** with **Coast Run** or use the same name for both. Save custom terminal colors first. Selecting a palette can clear them.
 
 ## AI setup
 
 Copy this into a local assistant with access to the Orca UI and CLI. It installs only the wallpaper plugin.
 
 ```text
-Install Golden Collie from https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip in Orca.
+Install Golden Collie from https://github.com/sangshy-go/orca-themes/releases/download/v1.6.1/Orca-Themes-plugin-1.6.1.zip in Orca.
 Check Plugins and orca plugin list --environment local --json first. Stop if shoreline-eight, shoreline-card-*, Landscapes or another copy is present, or if you lack access.
 Save my light and dark app and terminal themes, custom colors, matching, mode and opacity locally.
-Extract to a new permanent folder. Validate the root with orca plugin validate. Require shoreline-eight 1.6.0, data only, 17 app themes and no terminal palettes.
+Extract to a new permanent folder. Validate the root with orca plugin validate. Require shoreline-eight 1.6.1, data only, 17 app themes and no terminal palettes.
 Use From folder on the root only. Enable Themes for Orca, choose Golden Collie and use light mode. Keep my terminal colors and accessibility settings.
 If Background Opacity is 1, enter 0.65 and press Enter. Verify in a standalone terminal. On failure restore my saved settings. Report the result and backup location.
 ```
 
 ## Switch editions
 
+Upgrading from [1.6.0](https://github.com/sangshy-go/orca-themes/releases/tag/v1.6.0)? After backing up and selecting built-ins, update through your original source when 1.6.1 is available. For a folder install, replace the old contents with the extracted main pack and run `orca plugin update local.shoreline-eight --environment local`. Keep the backup outside the plugin folder.
+
 - **Back up** the old folder and source, appearance mode, light and dark app themes, terminal palettes, custom colors for both modes, terminal matching and opacity.
-- **Use one copy.** Switch to built-in app and terminal themes before removing the previous plugin. Remove overlapping standalone cards or Landscapes before enabling the main pack. Folder installs use `local.shoreline-eight`. Git and catalog installs use `sangshy-go.shoreline-eight`.
+- **Use one copy.** Switch to built-in app and terminal themes before removing the previous plugin if changing sources. Remove overlapping standalone cards or Landscapes before enabling the main pack. Folder installs use `local.shoreline-eight`. Git and catalog installs use `sangshy-go.shoreline-eight`.
 - **Reselect by name.** Santa Claus, Young Mage and Lake Academy remain in the 12-theme edition. Their IDs do not map to new scenes. Old palettes belonged to `shoreline-eight`. The separate plugin uses `shoreline-palettes`, so even a matching palette name needs manual selection. Reapply custom colors last.
 - **Restore** by switching to built-ins, removing the replacement and reinstalling the saved edition from its original source. Restore both sets of themes and palettes, then custom colors, matching, mode and opacity.
 
