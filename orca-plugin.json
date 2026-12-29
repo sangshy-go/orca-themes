@@ -2,100 +2,140 @@
   "manifestVersion": 2,
   "id": "shoreline-eight",
   "name": "Themes for Orca",
-  "version": "1.5.2",
+  "version": "1.6.0",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.324"
   },
   "execution": "data",
-  "description": "Orca Themes 非官方作品。启用前备份外观和终端色值，换色板会清除浅色覆盖。先选界面再选同号终端，浅色背景不透明度建议 0.65。",
+  "description": "Background Opacity 0.65 / 背景不透明度 0.65 · Enter ↵ 回车 · 12 light wallpapers with optional ANSI palettes. Community plugin · 浅色插画，应用前备份终端配色。",
   "cover": {
     "path": "cover.jpg",
-    "alt": "01 晴雪城楼、02 烟雨江南、03 海风花野、04 圣诞、05 元旦、06 春节、07 羊羊羊、08 边牧"
+    "alt": "Background Opacity 0.65, press Enter. 12 numbered wallpapers. 背景不透明度设为 0.65，按回车。12 款浅色插画。"
   },
   "contributes": {
     "themes": [
       {
         "id": "shoreline-snowfall",
-        "title": "01 晴雪城楼",
+        "title": "01 Art 壁纸 · Snow Gate 晴雪城楼",
         "path": "themes/snowfall.json"
       },
       {
         "id": "shoreline-jiangnan",
-        "title": "02 烟雨江南",
+        "title": "02 Art 壁纸 · Misty Jiangnan 烟雨江南",
         "path": "themes/jiangnan.json"
       },
       {
         "id": "shoreline-meadow",
-        "title": "03 海风花野",
+        "title": "03 Art 壁纸 · Coastal Meadow 海风花野",
         "path": "themes/meadow.json"
       },
       {
         "id": "shoreline-christmas",
-        "title": "04 圣诞",
+        "title": "04 Art 壁纸 · Christmas Tree 圣诞",
         "path": "themes/christmas.json"
       },
       {
         "id": "shoreline-newyear",
-        "title": "05 元旦",
+        "title": "05 Art 壁纸 · New Year 元旦",
         "path": "themes/newyear.json"
       },
       {
         "id": "shoreline-spring",
-        "title": "06 春节",
+        "title": "06 Art 壁纸 · Lunar New Year 春节",
         "path": "themes/spring.json"
       },
       {
         "id": "shoreline-sheep",
-        "title": "07 羊羊羊",
+        "title": "07 Art 壁纸 · Three Lambs 羊羊羊",
         "path": "themes/sheep.json"
       },
       {
         "id": "shoreline-collie",
-        "title": "08 边牧",
+        "title": "08 Art 壁纸 · Border Collie 边牧",
         "path": "themes/collie.json"
+      },
+      {
+        "id": "shoreline-santa",
+        "title": "09 Art 壁纸 · Santa Claus 圣诞老人",
+        "path": "themes/santa.json"
+      },
+      {
+        "id": "shoreline-cat",
+        "title": "10 Art 壁纸 · Window Cat 窗边猫咪",
+        "path": "themes/cat.json"
+      },
+      {
+        "id": "shoreline-mage",
+        "title": "11 Art 壁纸 · Young Mage 少年魔法师",
+        "path": "themes/mage.json"
+      },
+      {
+        "id": "shoreline-academy",
+        "title": "12 Art 壁纸 · Lake Academy 湖畔魔法学院",
+        "path": "themes/academy.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "shoreline-snowfall-ansi",
-        "title": "01 晴雪城楼",
+        "title": "01 ANSI 终端 · Snow Gate 晴雪城楼",
         "path": "themes/snowfall-terminal.json"
       },
       {
         "id": "shoreline-jiangnan-ansi",
-        "title": "02 烟雨江南",
+        "title": "02 ANSI 终端 · Misty Jiangnan 烟雨江南",
         "path": "themes/jiangnan-terminal.json"
       },
       {
         "id": "shoreline-meadow-ansi",
-        "title": "03 海风花野",
+        "title": "03 ANSI 终端 · Coastal Meadow 海风花野",
         "path": "themes/meadow-terminal.json"
       },
       {
         "id": "shoreline-christmas-ansi",
-        "title": "04 圣诞",
+        "title": "04 ANSI 终端 · Christmas Tree 圣诞",
         "path": "themes/christmas-terminal.json"
       },
       {
         "id": "shoreline-newyear-ansi",
-        "title": "05 元旦",
+        "title": "05 ANSI 终端 · New Year 元旦",
         "path": "themes/newyear-terminal.json"
       },
       {
         "id": "shoreline-spring-ansi",
-        "title": "06 春节",
+        "title": "06 ANSI 终端 · Lunar New Year 春节",
         "path": "themes/spring-terminal.json"
       },
       {
         "id": "shoreline-sheep-ansi",
-        "title": "07 羊羊羊",
+        "title": "07 ANSI 终端 · Three Lambs 羊羊羊",
         "path": "themes/sheep-terminal.json"
       },
       {
         "id": "shoreline-collie-ansi",
-        "title": "08 边牧",
+        "title": "08 ANSI 终端 · Border Collie 边牧",
         "path": "themes/collie-terminal.json"
+      },
+      {
+        "id": "shoreline-santa-ansi",
+        "title": "09 ANSI 终端 · Santa Claus 圣诞老人",
+        "path": "themes/santa-terminal.json"
+      },
+      {
+        "id": "shoreline-cat-ansi",
+        "title": "10 ANSI 终端 · Window Cat 窗边猫咪",
+        "path": "themes/cat-terminal.json"
+      },
+      {
+        "id": "shoreline-mage-ansi",
+        "title": "11 ANSI 终端 · Young Mage 少年魔法师",
+        "path": "themes/mage-terminal.json"
+      },
+      {
+        "id": "shoreline-academy-ansi",
+        "title": "12 ANSI 终端 · Lake Academy 湖畔魔法学院",
+        "path": "themes/academy-terminal.json"
       }
     ]
   }
