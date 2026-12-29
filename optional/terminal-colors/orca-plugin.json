@@ -1,0 +1,105 @@
+{
+  "manifestVersion": 2,
+  "id": "shoreline-palettes",
+  "name": "Terminal Colors for Orca",
+  "version": "1.6.0",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.324"
+  },
+  "execution": "data",
+  "description": "Pair 17 light scenes with terminal palettes in lagoon blue, violet and amber. Save custom colors before switching.",
+  "cover": {
+    "path": "cover.jpg",
+    "alt": "A preview of the optional terminal colors for 17 light themes."
+  },
+  "contributes": {
+    "terminalThemes": [
+      {
+        "id": "shoreline-snowfall-ansi",
+        "title": "Snow Gate",
+        "path": "themes/snowfall-terminal.json"
+      },
+      {
+        "id": "shoreline-jiangnan-ansi",
+        "title": "Misty Jiangnan",
+        "path": "themes/jiangnan-terminal.json"
+      },
+      {
+        "id": "shoreline-meadow-ansi",
+        "title": "Coastal Meadow",
+        "path": "themes/meadow-terminal.json"
+      },
+      {
+        "id": "shoreline-christmas-ansi",
+        "title": "Christmas Tree",
+        "path": "themes/christmas-terminal.json"
+      },
+      {
+        "id": "shoreline-newyear-ansi",
+        "title": "New Year",
+        "path": "themes/newyear-terminal.json"
+      },
+      {
+        "id": "shoreline-spring-ansi",
+        "title": "Lunar New Year",
+        "path": "themes/spring-terminal.json"
+      },
+      {
+        "id": "shoreline-sheep-ansi",
+        "title": "Three Lambs",
+        "path": "themes/sheep-terminal.json"
+      },
+      {
+        "id": "shoreline-collie-ansi",
+        "title": "Border Collie",
+        "path": "themes/collie-terminal.json"
+      },
+      {
+        "id": "studio-arcade-ansi",
+        "title": "Arcade Days",
+        "path": "themes/arcade-terminal.json"
+      },
+      {
+        "id": "shoreline-cat-ansi",
+        "title": "Window Cat",
+        "path": "themes/cat-terminal.json"
+      },
+      {
+        "id": "studio-lofi-ansi",
+        "title": "Lo-Fi Room",
+        "path": "themes/lofi-terminal.json"
+      },
+      {
+        "id": "studio-mecha-ansi",
+        "title": "Mecha Bay",
+        "path": "themes/mecha-terminal.json"
+      },
+      {
+        "id": "landscapes-fuji-ansi",
+        "title": "Fuji Dawn",
+        "path": "themes/fuji-terminal.json"
+      },
+      {
+        "id": "studio-coast-ansi",
+        "title": "Coast Run",
+        "path": "themes/coast-terminal.json"
+      },
+      {
+        "id": "landscapes-orbital-ansi",
+        "title": "Orbital Morning",
+        "path": "themes/orbital-terminal.json"
+      },
+      {
+        "id": "landscapes-pacific-ansi",
+        "title": "Pacific Break",
+        "path": "themes/pacific-terminal.json"
+      },
+      {
+        "id": "studio-golden-collie-ansi",
+        "title": "Golden Collie",
+        "path": "themes/golden-collie-terminal.json"
+      }
+    ]
+  }
+}

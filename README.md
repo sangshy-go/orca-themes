@@ -1,62 +1,87 @@
-**English** · [简体中文](README.zh-CN.md)
-
 # Orca Themes
 
-**Background Opacity 0.65 · Press Enter**　/　**背景不透明度 0.65 · 按回车**
+**English** · [Simplified Chinese](README.zh-CN.md)
 
-If your wallpaper is missing, search Settings for **Background Opacity**. The default of **1** hides images. Enter **0.65**, press **Enter**, then open a standalone terminal in light mode. Keep an existing value below 1 if it works for you.
+Bring a sunlit arcade, a quiet record room or a pair of meadow collies to Orca. Each of the **17 light themes** pairs an original wallpaper with matching tabs, sidebars and syntax colors. Pick a scene with one click and keep your terminal palette.
 
-![Background Opacity 0.65 and all twelve wallpapers](cover.jpg)
+**[Download 17 themes](https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip)** · [Gallery](#gallery) · [Install](#install) · [AI setup](#ai-setup) · [Optional terminal colors](optional/terminal-colors/README.md)
 
-**Themes for Orca** is a community plugin for Orca 1.4.324 and later. Version 1.6.0 adds Santa Claus, Window Cat, Young Mage and Lake Academy to the original eight themes. It runs no plugin code and needs no extra permissions.
+![Arcade Days in Orca with a turquoise sidebar, a sunlit arcade cabinet and a working terminal](docs/arcade-days.jpg)
 
-[Download the plugin ZIP](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.0/Orca-Themes-plugin-1.6.0.zip) · [Offline gallery](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.0/Orca-Themes-preview-1.6.0.html) · [Checksums](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.0/SHA256SUMS)
+*Arcade Days in a standalone Orca terminal with Background Opacity set to 0.65.*
 
-## Install once
+## Install
 
-1. Check **Plugins → Installed** for Themes for Orca, Orca Themes or earlier cards. If present, [update your existing copy](#update-and-restore). Before applying, record appearance mode, light and dark app and terminal themes, terminal matching switch, both sets of custom terminal colors and opacity. A palette change can clear custom colors.
-2. Find **Themes for Orca** by **sangshy-go** in Plugins. Check the version and enable it. Alternatively, extract the ZIP to a permanent location, then use **Plugins → Add plugin → From folder** and choose the folder containing `orca-plugin.json`. Confirm its source and click **Enable plugin** if prompted. Choose only one source.
-3. Enabling in the UI can select **01 Snow Gate** and its terminal palette. If needed, click **Use** on the plugin card. CLI installation alone does not change the theme. Choose light mode or System while your OS is light.
+The [main ZIP](https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip) contains both plugins. Install the root folder for wallpapers. The [terminal palettes](optional/terminal-colors/README.md) are a separate choice.
 
-## Show the wallpaper
+| Folder in the ZIP | What you get |
+| --- | --- |
+| `orca-themes-main` | **Themes for Orca** · 17 wallpapers and interface themes |
+| `orca-themes-main/optional/terminal-colors` | **Terminal Colors for Orca** · 17 optional palettes |
 
-In **Settings → Appearance**, search for **Background Opacity**. If it is 1, type **0.65** and press **Enter**. Check the saved value by reopening Settings. This plugin cannot change the setting for you.
+Both editions use **1.6.0**. GitHub `main` has 17 themes. The community catalog and the [v1.6.0 release](https://github.com/sangshy-go/orca-themes/releases/tag/v1.6.0) have 12. An unqualified Git install follows the tag. Switching editions is manual.
 
-![Settings search and the 0.65 field in Orca’s Chinese interface](docs/settings.png)
+1. Already have Orca Themes? Follow [Switch editions](#switch-editions) first. Save your appearance settings before applying a theme.
+2. Extract the ZIP to a permanent location. In **Plugins → Add plugin → From folder**, choose **orca-themes-main**, the folder containing the top-level `orca-plugin.json`. Enable **Themes for Orca**.
+3. Open the plugin details and click a scene such as **Golden Collie**. Use **Light** mode or **System** with a light desktop.
+4. Search Settings for **Background Opacity**. At **1** the wallpaper is hidden. Type **0.65** and **press Enter**. Check a standalone terminal. Keep a lower value if you already like it.
 
-**Same theme, different opacity.** These crops show the terminal and chat in Orca 1.4.326 on macOS. Chat uses at least 80% opacity. A chat split beside a terminal, the editor and sidebars can stay solid. Reduced effects hides images. Keep accessibility preferences intact.
+Reduced effects hides images. The editor and sidebars can stay opaque, and narrow windows crop the edges of the artwork.
 
-![Snow Gate in a terminal and chat at opacity 1 and 0.65](docs/opacity.png)
+## Gallery
 
-## Choose a different theme
+Open a picture for the full wallpaper. For an offline gallery, open `preview.html` in the extracted folder.
 
-Open **Plugins → Installed → Themes for Orca**. Select **10 Art** to apply Window Cat and the interface colors. To change the terminal palette too, choose **10 ANSI**. Restore any custom terminal colors afterwards. Set the editor to follow the app to use its syntax colors.
+| Golden Collie | Border Collie |
+|:---:|:---:|
+| [![Golden Collie](themes/golden-collie.jpg)](themes/golden-collie.jpg) | [![Border Collie](themes/collie.jpg)](themes/collie.jpg) |
 
-Orca lists 12 wallpapers and 12 independent palettes. **Use** on the card pairs the first entries. Separate Art and ANSI labels prevent mix-ups, so the Appearance shortcut that relies on identical names is unavailable. Open [preview.html](preview.html) locally to see each wallpaper once. Switch between English and 简体中文 there. Native labels are fixed and bilingual. The gallery never changes Orca.
+| Arcade Days | Lo-Fi Room | Mecha Bay |
+|:---:|:---:|:---:|
+| [![Arcade Days](themes/arcade.jpg)](themes/arcade.jpg) | [![Lo-Fi Room](themes/lofi.jpg)](themes/lofi.jpg) | [![Mecha Bay](themes/mecha.jpg)](themes/mecha.jpg) |
 
-## Ask a local assistant to install and apply
+| Coast Run | Pacific Break | Coastal Meadow |
+|:---:|:---:|:---:|
+| [![Coast Run](themes/coast.jpg)](themes/coast.jpg) | [![Pacific Break](themes/pacific.jpg)](themes/pacific.jpg) | [![Coastal Meadow](themes/meadow.jpg)](themes/meadow.jpg) |
 
-The assistant needs existing permission to operate the Orca window and local CLI. With CLI access alone it can install, but cannot complete visual setup.
+| Fuji Dawn | Misty Jiangnan | Snow Gate |
+|:---:|:---:|:---:|
+| [![Fuji Dawn](themes/fuji.jpg)](themes/fuji.jpg) | [![Misty Jiangnan](themes/jiangnan.jpg)](themes/jiangnan.jpg) | [![Snow Gate](themes/snowfall.jpg)](themes/snowfall.jpg) |
+
+| Window Cat | Three Lambs | Orbital Morning |
+|:---:|:---:|:---:|
+| [![Window Cat](themes/cat.jpg)](themes/cat.jpg) | [![Three Lambs](themes/sheep.jpg)](themes/sheep.jpg) | [![Orbital Morning](themes/orbital.jpg)](themes/orbital.jpg) |
+
+| Christmas Tree | New Year | Lunar New Year |
+|:---:|:---:|:---:|
+| [![Christmas Tree](themes/christmas.jpg)](themes/christmas.jpg) | [![New Year](themes/newyear.jpg)](themes/newyear.jpg) | [![Lunar New Year](themes/spring.jpg)](themes/spring.jpg) |
+
+## Optional terminal colors
+
+Keep your current palette or install [Terminal Colors for Orca](optional/terminal-colors/README.md) from the same ZIP. Select the palette by name in its own plugin details. You can pair **Fuji Dawn** with **Coast Run** or use the same name for both. Save custom terminal colors first. Selecting a palette can clear them.
+
+## AI setup
+
+Copy this into a local assistant with access to the Orca UI and CLI. It installs only the wallpaper plugin.
 
 ```text
-Install Orca Themes from https://github.com/sangshy-go/orca-themes and show 01 Snow Gate on my Mac using only the official Orca UI and CLI.
-Check screen access and run orca plugin list --environment local --json. Check every source for shoreline-eight and shoreline-card-*.
-Reuse only a verified enabled sangshy-go.shoreline-eight at 1.6.0. Stop for earlier versions, local copies, cards, ambiguity, missing permissions, approval requests, reduced effects or incomplete backup. Never install duplicates.
-First save my appearance mode, both app and terminal themes, matching switch, both custom terminal color sets and Background Opacity locally via the UI.
-Only if absent, run orca plugin install sangshy-go/orca-themes --environment local --json. Recheck source, version, data-only execution and idle status.
-Click Use on the plugin card once if available. If already active, choose 01 Art and 01 ANSI in details as needed. Use light mode if necessary.
-Only if opacity was 1, search Settings for Background Opacity, enter 0.65 and press Enter. Restore any cleared colors. Reopen Settings to verify and confirm the image in a standalone terminal.
-On failure restore themes first, then colors, switch, mode and opacity. Report the result and backup location. Never edit private files or change accessibility.
+Install Golden Collie from https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip in Orca.
+Check Plugins and orca plugin list --environment local --json first. Stop if shoreline-eight, shoreline-card-*, Landscapes or another copy is present, or if you lack access.
+Save my light and dark app and terminal themes, custom colors, matching, mode and opacity locally.
+Extract to a new permanent folder. Validate the root with orca plugin validate. Require shoreline-eight 1.6.0, data only, 17 app themes and no terminal palettes.
+Use From folder on the root only. Enable Themes for Orca, choose Golden Collie and use light mode. Keep my terminal colors and accessibility settings.
+If Background Opacity is 1, enter 0.65 and press Enter. Verify in a standalone terminal. On failure restore my saved settings. Report the result and backup location.
 ```
 
-## Update and restore
+## Switch editions
 
-Check `orca plugin list --environment local --json` before and after an update. Keep the original installation source.
+- **Back up** the old folder and source, appearance mode, light and dark app themes, terminal palettes, custom colors for both modes, terminal matching and opacity.
+- **Use one copy.** Switch to built-in app and terminal themes before removing the previous plugin. Remove overlapping standalone cards or Landscapes before enabling the main pack. Folder installs use `local.shoreline-eight`. Git and catalog installs use `sangshy-go.shoreline-eight`.
+- **Reselect by name.** Santa Claus, Young Mage and Lake Academy remain in the 12-theme edition. Their IDs do not map to new scenes. Old palettes belonged to `shoreline-eight`. The separate plugin uses `shoreline-palettes`, so even a matching palette name needs manual selection. Reapply custom colors last.
+- **Restore** by switching to built-ins, removing the replacement and reinstalling the saved edition from its original source. Restore both sets of themes and palettes, then custom colors, matching, mode and opacity.
 
-- **Community catalog** · Update **sangshy-go.shoreline-eight** once the new version is listed. Automatic updates depend on catalog availability, the plugin being enabled and your auto-update preference.
-- **Direct GitHub install** · Run `orca plugin update sangshy-go.shoreline-eight --environment local --json`. Tagged installs follow newer version tags. A pinned commit stays fixed.
-- **Local folder** · Back up the original directory, retain local edits, replace the contents in place and run `orca plugin update local.shoreline-eight --environment local --json`. Separate `local.shoreline-card-*` cards cannot upgrade into this pack. Do not install another copy over them.
+## Compatibility and license
 
-Immediately after applying the pack, use **Switch back** to undo that selection. Restore separately edited opacity yourself. Later, choose your saved app and terminal themes first, then restore custom colors, matching switch, mode and opacity in **Settings → Appearance** before uninstalling from Plugins.
+Orca **1.4.324+** · Light mode · Both plugins contain data only and request no extra permissions.
 
-[MIT](LICENSE) · Illustrations generated with OpenAI image generation. Product names and trademarks belong to their owners. To customize, retain IDs, edit the JPEG and JSON files under `themes/`, then run `orca plugin validate .`, `orca plugin inspect .` and `orca plugin check .`. See the [Orca theme reference](https://github.com/stablyai/orca/blob/v1.4.326/docs/reference/plugin-themes.md#background-image).
+[MIT](LICENSE) · Original illustrations created with OpenAI image generation. This is an independent community project.

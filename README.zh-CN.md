@@ -1,62 +1,87 @@
-[English](README.md) · **简体中文**
-
 # Orca Themes
 
-**背景不透明度 0.65 · 按回车**　/　**Background Opacity 0.65 · Press Enter**
+[English](README.md) · **简体中文**
 
-选了主题却看不到图？在设置中搜索「背景不透明度」。默认值 **1** 会挡住图片，输入 **0.65** 并按 **回车**，在浅色模式打开独立终端。已有小于 1 的合适数值可以保留。
+把午后的街机房、窗边的唱片桌，或草地上的边牧带进 Orca。**17 款浅色主题**各有一幅原创壁纸，标签栏、侧栏和代码高亮跟随画面配色。点一次就能切换场景，继续用你喜欢的终端配色。
 
-![背景不透明度与 12 幅插画](cover.jpg)
+**[下载 17 款主题](https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip)** · [画廊](#画廊) · [安装](#安装) · [AI 快速安装](#ai-快速安装) · [可选终端配色](#可选终端配色)
 
-插件显示名为 **Themes for Orca**。这是面向 Orca 1.4.324 及以上版本的社区作品。1.6.0 保留原八款，新增圣诞老人、窗边猫咪、少年魔法师和湖畔魔法学院。纯数据，不运行插件代码，无额外授权。
+![Orca 独立终端中的复古街机房，搭配蓝绿色侧栏](docs/arcade-days.jpg)
 
-[下载插件 ZIP](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.0/Orca-Themes-plugin-1.6.0.zip) · [离线预览](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.0/Orca-Themes-preview-1.6.0.html) · [校验值](https://github.com/sangshy-go/orca-themes/releases/download/v1.6.0/SHA256SUMS)
+*Arcade Days 在 Orca 独立终端中的实拍，背景不透明度为 0.65。*
 
-## 只安装一次
+## 安装
 
-1. 在「插件 → 已安装」检查是否已有 Themes for Orca、Orca Themes 或旧八卡版。已有版本请按[原来源更新](#更新与恢复)。应用前记下明暗模式、深浅应用和终端主题、「匹配深色模式」开关、两套终端自定义色值和背景不透明度。换色板可能清空自定义色。
-2. 在「插件」搜索 **sangshy-go** 的 **Themes for Orca**，确认版本后安装启用。也可以把 ZIP 解压到固定位置，打开「插件 → 添加插件 → 从文件夹…」，选择直接包含 `orca-plugin.json` 的目录，核对来源后安装。如显示待审查，点「启用插件」。两种来源选一个即可。
-3. 界面启用时可自动选中 **01 晴雪城楼** 和配套色板。若尚未选中，点卡片上的「使用」。CLI 安装不选肤。请用浅色模式，或在系统为浅色时跟随系统。
+[下载 main 压缩包](https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip)，一次解压得到两个插件。只想换壁纸，安装根目录即可。
 
-## 第一次显示壁纸
+| 解压后选择的文件夹 | 内容 |
+| --- | --- |
+| `orca-themes-main` | **Themes for Orca** · 17 款壁纸和界面主题 |
+| `orca-themes-main/optional/terminal-colors` | **Terminal Colors for Orca** · 17 套独立选装的终端色板 |
 
-在「设置 → 外观」搜索「背景不透明度」。如果当前为 1，输入 **0.65**，**按回车**，再打开设置确认已保存。插件无法代改这一项。
+两个版本都标为 **1.6.0**。GitHub 的 `main` 提供 17 款，社区目录和 [v1.6.0 发布页](https://github.com/sangshy-go/orca-themes/releases/tag/v1.6.0)保留 12 款。只输入仓库名安装会优先取标签版。两个版本之间需要手动切换。
 
-![设置中的背景不透明度搜索入口与 0.65 输入框](docs/settings.png)
+1. 已装过 Orca Themes 请先看[版本切换](#版本切换)。应用主题前先记录外观设置。
+2. 解压到固定位置，打开**插件 → 添加插件 → 从文件夹**，选择直接包含顶层 `orca-plugin.json` 的 **orca-themes-main**，启用 **Themes for Orca**。
+3. 在插件详情中点选 **Golden Collie** 等英文名。使用浅色模式，或在系统为浅色时跟随系统。
+4. 在设置中搜索**背景不透明度**。[该值](docs/settings.png)为 **1** 时壁纸不可见。输入 **0.65** 并**按回车**，打开独立终端查看。如果原值已小于 1 且效果合适，可以保留。
 
-下图是同一款晴雪城楼在 macOS 官方 Orca 1.4.326 的实拍裁切。聊天遮罩至少为 80%。与终端分屏的聊天、编辑器和侧栏可保持实色。开启「减少视觉效果」时壁纸隐藏，请保留自己的辅助功能偏好。
+开启「减少视觉效果」会隐藏壁纸。编辑器和侧栏可能保持不透明，窄窗口会裁切部分画面边缘。
 
-![独立终端与独立聊天在不透明度 1 和 0.65 时的差别](docs/opacity.png)
+## 画廊
 
-## 换一款
+点击图片查看原画。双击解压目录中的 `preview.html` 可离线浏览并切换语言。
 
-在「插件 → 已安装 → Themes for Orca」详情页，点 **10 Art 壁纸** 即可换上窗边猫咪和界面配色。需要配套终端色板时，再点 **10 ANSI 终端**。选完后按需回填自定义色。编辑器设为「与应用主题相同」即可跟随语法配色。
+| 金白边牧 · Golden Collie | 黑白边牧 · Border Collie |
+|:---:|:---:|
+| [![Golden Collie](themes/golden-collie.jpg)](themes/golden-collie.jpg) | [![Border Collie](themes/collie.jpg)](themes/collie.jpg) |
 
-Orca 固定分列 12 个壁纸和 12 个色板。卡片上的「使用」只联动第一组。为了便于区分，Art 和 ANSI 名称不同，因此外观页按同名匹配的「使用主题配色」快捷入口不可用。解压后双击 [preview.html](preview.html) 可离线查看原图，每款只列一次。右上角可切换 English 与简体中文。原生条目是固定双语文字，预览不会操作 Orca。
+| 复古街机房 · Arcade Days | 黑胶小屋 · Lo-Fi Room | 机甲整备库 · Mecha Bay |
+|:---:|:---:|:---:|
+| [![Arcade Days](themes/arcade.jpg)](themes/arcade.jpg) | [![Lo-Fi Room](themes/lofi.jpg)](themes/lofi.jpg) | [![Mecha Bay](themes/mecha.jpg)](themes/mecha.jpg) |
 
-## 复制给本机 AI 安装并应用
+| 海岸飞驰 · Coast Run | 太平洋浪花 · Pacific Break | 海风花野 · Coastal Meadow |
+|:---:|:---:|:---:|
+| [![Coast Run](themes/coast.jpg)](themes/coast.jpg) | [![Pacific Break](themes/pacific.jpg)](themes/pacific.jpg) | [![Coastal Meadow](themes/meadow.jpg)](themes/meadow.jpg) |
 
-仅适用于已经获准操作 Orca 窗口和本机 CLI 的助手。只有终端权限时能安装，无法完成显图步骤。
+| 晨光富士 · Fuji Dawn | 烟雨江南 · Misty Jiangnan | 晴雪城楼 · Snow Gate |
+|:---:|:---:|:---:|
+| [![Fuji Dawn](themes/fuji.jpg)](themes/fuji.jpg) | [![Misty Jiangnan](themes/jiangnan.jpg)](themes/jiangnan.jpg) | [![Snow Gate](themes/snowfall.jpg)](themes/snowfall.jpg) |
+
+| 窗边猫咪 · Window Cat | 羊羊羊 · Three Lambs | 轨道晨光 · Orbital Morning |
+|:---:|:---:|:---:|
+| [![Window Cat](themes/cat.jpg)](themes/cat.jpg) | [![Three Lambs](themes/sheep.jpg)](themes/sheep.jpg) | [![Orbital Morning](themes/orbital.jpg)](themes/orbital.jpg) |
+
+| 圣诞 · Christmas Tree | 元旦 · New Year | 春节 · Lunar New Year |
+|:---:|:---:|:---:|
+| [![Christmas Tree](themes/christmas.jpg)](themes/christmas.jpg) | [![New Year](themes/newyear.jpg)](themes/newyear.jpg) | [![Lunar New Year](themes/spring.jpg)](themes/spring.jpg) |
+
+## 可选终端配色
+
+可以沿用现有终端色板，也可在「从文件夹」中另选同一个压缩包里的 [optional/terminal-colors](optional/terminal-colors/README.md)，启用 **Terminal Colors for Orca**。在它的详情中点选同名色板，也能让 **Fuji Dawn** 壁纸搭配 **Coast Run** 色板。手动切换色板可能清除自定义颜色，请先备份，选定后再补回。
+
+## AI 快速安装
+
+将下面的请求复制给有权操作本机 Orca 界面和 CLI 的助手，仅安装壁纸主包。
 
 ```text
-请在本机 Mac 安装 https://github.com/sangshy-go/orca-themes 并显示 01 晴雪城楼，只用官方 Orca 界面和 CLI。
-先确认已有控屏权限，用 orca plugin list --environment local --json 查所有来源的 shoreline-eight 和 shoreline-card-*。
-只复用来源明确且已启用的 sangshy-go.shoreline-eight 1.6.0。遇到旧版、本地版、旧卡片、来源冲突、缺权限、需要审批、开启减少效果或无法完整备份时停下说明，不重复安装。
-操作前从界面把明暗模式、深浅应用与终端主题、匹配开关、深浅终端自定义色和背景不透明度备份到本地。
-仅在尚未安装时执行 orca plugin install sangshy-go/orca-themes --environment local --json。复查来源、版本、纯数据类型和 idle 状态。
-如有「使用」按钮，点一次。已在使用中时，从详情按需选 01 Art 和 01 ANSI。必要时选浅色。
-仅当原值为 1 时，在设置中搜索「背景不透明度」，输入 0.65 并按回车。补回被清除的自定义色。重开设置核对，并在独立终端确认图片。
-失败时先恢复主题，再恢复色值、开关、模式和不透明度。报告结果和备份位置，不改私有文件或辅助功能。
+请从 https://github.com/sangshy-go/orca-themes/archive/refs/heads/main.zip 安装 Orca Themes 并应用 Golden Collie。
+先查插件列表和 orca plugin list --environment local --json。若已有 shoreline-eight、shoreline-card-*、Landscapes 或其他副本，或缺少操作权限，请停止并说明。
+在本地备份明暗两套应用主题、终端色板、自定义颜色、匹配开关、明暗模式与不透明度。
+解压至新的固定目录，用 orca plugin validate 校验根目录，确认是纯数据的 shoreline-eight 1.6.0，含 17 款应用主题，无终端色板。
+仅从文件夹安装根目录，启用 Themes for Orca，选中 Golden Collie 并使用浅色模式。保留现有终端配色和辅助功能设置。
+如果背景不透明度为 1，输入 0.65 并回车。在独立终端确认效果，失败时恢复原设置，最后告知结果和备份位置。
 ```
 
-## 更新与恢复
+## 版本切换
 
-更新前后运行 `orca plugin list --environment local --json` 核对来源、版本与状态。沿用原安装来源。
+- **备份**原文件夹和来源，记下明暗模式、明暗两套应用主题、终端色板和自定义色，以及终端匹配开关与背景不透明度。
+- **只保留一份主包**。先切换到内置应用主题与内置终端色板，再移除旧插件。启用主包前也要移除内容重叠的旧独立卡片或 Landscapes 补充包。从文件夹安装的标识是 `local.shoreline-eight`，Git 和社区安装的是 `sangshy-go.shoreline-eight`。
+- **按名称重选**。Santa Claus、Young Mage 和 Lake Academy 保留在 12 款版，旧标识不会自动映射到新场景。旧色板来自 `shoreline-eight`，独立色板插件为 `shoreline-palettes`，同名色板也要手动选择。最后补回自定义颜色。
+- **恢复旧版**。先换回内置主题和内置色板，移除替代插件，从原来源恢复备份的版本。重新选择原明暗主题和终端色板，再恢复自定义颜色、匹配开关、明暗模式和不透明度。
 
-- **社区目录**　目录收录新版后更新 `sangshy-go.shoreline-eight`。只有目录已提供兼容版本、插件已启用且打开了「自动更新插件」，才可能自动获取更新。
-- **GitHub 直装**　运行 `orca plugin update sangshy-go.shoreline-eight --environment local --json`。标签安装跟随新版本标签，固定到提交的安装不会自动跟随。
-- **本地文件夹**　先备份原目录并保留自己的改动，将新版内容放回原位置，运行 `orca plugin update local.shoreline-eight --environment local --json`。旧八卡版 `local.shoreline-card-*` 不能直接升级成单包，请勿重复叠装。
+## 兼容与许可
 
-整包应用后可立即点「切换回去」撤销本次选择。另改的不透明度要自行恢复。提示消失后，在「设置 → 外观」按备份先选回原应用和终端主题，再恢复自定义色、匹配开关、模式和不透明度。最后在「插件 → 已安装」的更多菜单中卸载。
+适用于 **Orca 1.4.324 及以上版本**的浅色模式。两个插件均为纯数据，无需额外权限。
 
-[MIT 许可](LICENSE) · 插画由项目使用 OpenAI 图像生成工具创作。名称和标识归各自权利人。自制皮肤请保留原 ID，修改 `themes/` 下对应的 JPEG 与两份 JSON，运行 `orca plugin validate .`、`orca plugin inspect .` 和 `orca plugin check .`。[Orca 主题规范](https://github.com/stablyai/orca/blob/v1.4.326/docs/reference/plugin-themes.md#background-image)
+[MIT 许可证](LICENSE) · 原创插画使用 OpenAI 图像生成工具制作。本项目由社区独立维护。

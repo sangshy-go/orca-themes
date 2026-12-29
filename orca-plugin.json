@@ -8,134 +8,97 @@
     "orca": ">=1.4.324"
   },
   "execution": "data",
-  "description": "Background Opacity 0.65 / 背景不透明度 0.65 · Enter ↵ 回车 · 12 light wallpapers with optional ANSI palettes. Community plugin · 浅色插画，应用前备份终端配色。",
+  "description": "Playful collies, neon arcades and coastal drives in 17 scenes with matching light interface colors. Set Background Opacity to 0.65 and press Enter.",
   "cover": {
     "path": "cover.jpg",
-    "alt": "Background Opacity 0.65, press Enter. 12 numbered wallpapers. 背景不透明度设为 0.65，按回车。12 款浅色插画。"
+    "alt": "Golden Collie, Arcade Days, Lo-Fi Room, Mecha Bay and Coast Run. Background Opacity 0.65, press Enter."
   },
   "contributes": {
     "themes": [
       {
         "id": "shoreline-snowfall",
-        "title": "01 Art 壁纸 · Snow Gate 晴雪城楼",
+        "title": "Snow Gate",
         "path": "themes/snowfall.json"
       },
       {
         "id": "shoreline-jiangnan",
-        "title": "02 Art 壁纸 · Misty Jiangnan 烟雨江南",
+        "title": "Misty Jiangnan",
         "path": "themes/jiangnan.json"
       },
       {
         "id": "shoreline-meadow",
-        "title": "03 Art 壁纸 · Coastal Meadow 海风花野",
+        "title": "Coastal Meadow",
         "path": "themes/meadow.json"
       },
       {
         "id": "shoreline-christmas",
-        "title": "04 Art 壁纸 · Christmas Tree 圣诞",
+        "title": "Christmas Tree",
         "path": "themes/christmas.json"
       },
       {
         "id": "shoreline-newyear",
-        "title": "05 Art 壁纸 · New Year 元旦",
+        "title": "New Year",
         "path": "themes/newyear.json"
       },
       {
         "id": "shoreline-spring",
-        "title": "06 Art 壁纸 · Lunar New Year 春节",
+        "title": "Lunar New Year",
         "path": "themes/spring.json"
       },
       {
         "id": "shoreline-sheep",
-        "title": "07 Art 壁纸 · Three Lambs 羊羊羊",
+        "title": "Three Lambs",
         "path": "themes/sheep.json"
       },
       {
         "id": "shoreline-collie",
-        "title": "08 Art 壁纸 · Border Collie 边牧",
+        "title": "Border Collie",
         "path": "themes/collie.json"
       },
       {
-        "id": "shoreline-santa",
-        "title": "09 Art 壁纸 · Santa Claus 圣诞老人",
-        "path": "themes/santa.json"
+        "id": "studio-arcade",
+        "title": "Arcade Days",
+        "path": "themes/arcade.json"
       },
       {
         "id": "shoreline-cat",
-        "title": "10 Art 壁纸 · Window Cat 窗边猫咪",
+        "title": "Window Cat",
         "path": "themes/cat.json"
       },
       {
-        "id": "shoreline-mage",
-        "title": "11 Art 壁纸 · Young Mage 少年魔法师",
-        "path": "themes/mage.json"
+        "id": "studio-lofi",
+        "title": "Lo-Fi Room",
+        "path": "themes/lofi.json"
       },
       {
-        "id": "shoreline-academy",
-        "title": "12 Art 壁纸 · Lake Academy 湖畔魔法学院",
-        "path": "themes/academy.json"
-      }
-    ],
-    "terminalThemes": [
-      {
-        "id": "shoreline-snowfall-ansi",
-        "title": "01 ANSI 终端 · Snow Gate 晴雪城楼",
-        "path": "themes/snowfall-terminal.json"
+        "id": "studio-mecha",
+        "title": "Mecha Bay",
+        "path": "themes/mecha.json"
       },
       {
-        "id": "shoreline-jiangnan-ansi",
-        "title": "02 ANSI 终端 · Misty Jiangnan 烟雨江南",
-        "path": "themes/jiangnan-terminal.json"
+        "id": "landscapes-fuji",
+        "title": "Fuji Dawn",
+        "path": "themes/fuji.json"
       },
       {
-        "id": "shoreline-meadow-ansi",
-        "title": "03 ANSI 终端 · Coastal Meadow 海风花野",
-        "path": "themes/meadow-terminal.json"
+        "id": "studio-coast",
+        "title": "Coast Run",
+        "path": "themes/coast.json"
       },
       {
-        "id": "shoreline-christmas-ansi",
-        "title": "04 ANSI 终端 · Christmas Tree 圣诞",
-        "path": "themes/christmas-terminal.json"
+        "id": "landscapes-orbital",
+        "title": "Orbital Morning",
+        "path": "themes/orbital.json"
       },
       {
-        "id": "shoreline-newyear-ansi",
-        "title": "05 ANSI 终端 · New Year 元旦",
-        "path": "themes/newyear-terminal.json"
+        "id": "landscapes-pacific",
+        "title": "Pacific Break",
+        "path": "themes/pacific.json"
       },
       {
-        "id": "shoreline-spring-ansi",
-        "title": "06 ANSI 终端 · Lunar New Year 春节",
-        "path": "themes/spring-terminal.json"
-      },
-      {
-        "id": "shoreline-sheep-ansi",
-        "title": "07 ANSI 终端 · Three Lambs 羊羊羊",
-        "path": "themes/sheep-terminal.json"
-      },
-      {
-        "id": "shoreline-collie-ansi",
-        "title": "08 ANSI 终端 · Border Collie 边牧",
-        "path": "themes/collie-terminal.json"
-      },
-      {
-        "id": "shoreline-santa-ansi",
-        "title": "09 ANSI 终端 · Santa Claus 圣诞老人",
-        "path": "themes/santa-terminal.json"
-      },
-      {
-        "id": "shoreline-cat-ansi",
-        "title": "10 ANSI 终端 · Window Cat 窗边猫咪",
-        "path": "themes/cat-terminal.json"
-      },
-      {
-        "id": "shoreline-mage-ansi",
-        "title": "11 ANSI 终端 · Young Mage 少年魔法师",
-        "path": "themes/mage-terminal.json"
-      },
-      {
-        "id": "shoreline-academy-ansi",
-        "title": "12 ANSI 终端 · Lake Academy 湖畔魔法学院",
-        "path": "themes/academy-terminal.json"
+        "id": "studio-golden-collie",
+        "title": "Golden Collie",
+        "path": "themes/golden-collie.json"
       }
     ]
   }

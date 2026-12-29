@@ -22,7 +22,6 @@ section button:hover{box-shadow:0 3px 18px #17334d1a;border-color:var(--mark)}
 img{display:block;width:100%;object-fit:cover}
 section img{aspect-ratio:16/9;object-position:75% 75%}
 .row{padding:12px 15px;font-weight:620}
-em{font:500 13px/1.2 ui-monospace,monospace;color:var(--mark);margin-right:11px}
 i{width:12px;height:12px;background:var(--mark);border-radius:50%;flex:none}
 dialog{border:0;border-radius:16px;padding:0;width:min(93vw,1320px);background:#fff;color:inherit;overflow:auto}
 dialog::backdrop{background:#0b2035ad}
@@ -31,7 +30,7 @@ figcaption,footer{padding:14px 18px}
 footer{padding-inline:0;margin-top:12px;border-top:1px solid #dce3e3;color:#49636a;font-size:13px}
 #lang{flex:none}
 @media(min-width:1250px){section{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:700px){section{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.row{font-size:13px;padding:10px;gap:2px}.row i{display:none}em{margin-right:6px}footer{display:block}}
+@media(max-width:700px){section{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.row{font-size:13px;padding:10px;gap:2px}.row i{display:none}footer{display:block}}
 @media(max-width:385px){section{grid-template-columns:1fr}}
 </style>
 <main>
@@ -44,18 +43,25 @@ footer{padding-inline:0;margin-top:12px;border-top:1px solid #dce3e3;color:#4963
 </main>
 <dialog><img alt=""><figcaption><b></b><button id="close"></button></figcaption></dialog>
 <script>
-const items=[["snowfall", "Snow Gate", "晴雪城楼", "#E8F5FF", "#112F48", "#115B95"],
-["jiangnan", "Misty Jiangnan", "烟雨江南", "#EAF5EF", "#142F2B", "#176659"],
-["meadow", "Coastal Meadow", "海风花野", "#FFF6E8", "#38271F", "#A44028"],
-["christmas", "Christmas Tree", "圣诞", "#EFFAF4", "#17372E", "#116345"],
-["newyear", "New Year", "元旦", "#FCF3FF", "#31263F", "#67459E"],
-["spring", "Lunar New Year", "春节", "#FFF3ED", "#422327", "#A22920"],
-["sheep", "Three Lambs", "羊羊羊", "#FCFBE9", "#29351B", "#486813"],
-["collie", "Border Collie", "边牧", "#F1F5FF", "#1C2C46", "#2E528F"],
-["santa", "Santa Claus", "圣诞老人", "#FFF2F3", "#421F2B", "#9A2542"],
-["cat", "Window Cat", "窗边猫咪", "#FFF7E8", "#392812", "#88460F"],
-["mage", "Young Mage", "少年魔法师", "#F3F2FF", "#262044", "#50449D"],
-["academy", "Lake Academy", "湖畔魔法学院", "#EDFBF8", "#12363B", "#006364"]]
+const items=[
+  ["golden-collie","Golden Collie","金白边牧","#FFFAE5","#29391D","#784205"],
+  ["arcade","Arcade Days","复古街机房","#E5FAFF","#0B2D46","#005D78"],
+  ["lofi","Lo-Fi Room","黑胶小屋","#F8F3FF","#2F214B","#5D399B"],
+  ["mecha","Mecha Bay","机甲整备库","#EEF5FA","#162E42","#874000"],
+  ["coast","Coast Run","海岸飞驰","#EBF9FF","#112C4B","#9C2025"],
+  ["snowfall","Snow Gate","晴雪城楼","#E8F5FF","#112F48","#115B95"],
+  ["jiangnan","Misty Jiangnan","烟雨江南","#EAF5EF","#142F2B","#176659"],
+  ["meadow","Coastal Meadow","海风花野","#FFF6E8","#38271F","#A44028"],
+  ["christmas","Christmas Tree","圣诞","#EFFAF4","#17372E","#116345"],
+  ["newyear","New Year","元旦","#FCF3FF","#31263F","#67459E"],
+  ["spring","Lunar New Year","春节","#FFF3ED","#422327","#A22920"],
+  ["sheep","Three Lambs","羊羊羊","#FCFBE9","#29351B","#486813"],
+  ["collie","Border Collie","黑白边牧","#F1F5FF","#1C2C46","#2E528F"],
+  ["cat","Window Cat","窗边猫咪","#FFF7E8","#392812","#88460F"],
+  ["fuji","Fuji Dawn","晨光富士","#FFF5DE","#17294A","#9A350F"],
+  ["orbital","Orbital Morning","轨道晨光","#EBF7FF","#0E2750","#1146A6"],
+  ["pacific","Pacific Break","太平洋浪花","#E6FCF7","#093339","#005859"]
+]
 const q=s=>document.querySelector(s), modal=q('dialog')
 let zh=false
 function render(){
@@ -63,19 +69,19 @@ function render(){
   q('#lang').textContent=zh?'English':'简体中文'
   q('#lang').lang=zh?'en':'zh-CN'
   q('#opacity').textContent=zh?'首次显图 · 浅色模式下，若背景不透明度为 1，请在设置中搜索「背景不透明度」，输入 0.65 并按回车。':'First wallpaper · In light mode, if Background Opacity is 1, search Settings for Background Opacity, enter 0.65 and press Enter.'
-  q('summary').textContent=zh?'安装、更新和恢复':'Install, update and restore'
-  q('#setup').textContent=zh?'先记下明暗模式、深浅主题、终端色板、匹配开关、自定义色值和不透明度。已有本地版或八卡版请勿叠装。社区版按原来源更新。启用后若未选中主题，点插件卡片的「使用」。已有小于 1 的不透明度可保留，减少视觉效果开启时图片隐藏。':'Record mode, both app and terminal themes, matching switch, custom colors and opacity. Avoid duplicates with local or older card installs. Update through the original source. If no theme is selected after enabling, click Use on the plugin card. Keep an existing opacity below 1. Reduced effects hides images.'
-  q('#restore').textContent=zh?'切换色板可能清空自定义色。整包应用后可立即点「切换回去」。之后按备份恢复主题、配色、开关、模式和不透明度。':'Choosing a palette may clear custom colors. Use Switch back immediately after applying the pack, or restore the saved themes, colors, switch, mode and opacity manually.'
-  q('#hint').textContent=zh?'此页仅供预览，点图放大。在 Orca 插件详情选 Art 壁纸可切换图片与界面。需要配套终端色板时，再选同号 ANSI。':'Preview only. Select an image to enlarge it. In Orca, choose Art for the wallpaper and interface, then the same ANSI number for optional terminal colors.'
-  q('#note').textContent=zh?'社区作品 · 语言切换仅用于本页。':'Community gallery · Language selection applies to this page only.'
+  q('summary').textContent=zh?"安装与恢复":"Install and restore"
+  q('#setup').textContent=zh?"先备份外观设置。解压 main 压缩包，在插件 → 添加插件 → 从文件夹选择 orca-themes-main，启用 Themes for Orca。配套终端色板可另选 optional/terminal-colors 安装。更换旧版前请先读安装说明。":"Save your appearance settings first. Extract the main ZIP. In Plugins → Add plugin → From folder, select orca-themes-main and enable Themes for Orca. Install optional/terminal-colors separately only if you want matching terminal colors. See the README before replacing an existing copy."
+  q('#restore').textContent=zh?"换色板可能清除自定义颜色。恢复时先还原应用和终端主题，再还原自定义色、匹配开关、模式与不透明度。":"A palette change may clear custom colors. To undo, restore your app and terminal themes first, then custom colors, matching, mode and opacity."
+  q('#hint').textContent=zh?"点图查看原画。请在 Themes for Orca 详情中选择对应的英文名，用独立终端查看效果。开启减少视觉效果时会隐藏壁纸。":"Select a scene to see the full wallpaper. In Orca, choose its name under Themes for Orca. Check a standalone terminal with Reduced effects off."
+  q('#note').textContent=zh?"17 款浅色主题 · 本页预览不会更改 Orca 设置。":"17 light themes · This gallery leaves Orca settings untouched."
   q('#close').textContent=zh?'关闭':'Close'
   q('section').replaceChildren()
-  items.forEach(([id,en,cn,paper,ink,mark],i)=>{
-    const b=document.createElement('button'), img=new Image(), name=zh?cn:en
+  items.forEach(([id,en,cn,paper,ink,mark])=>{
+    const b=document.createElement('button'), img=new Image(), name=zh?cn+" · "+en:en
     img.src='themes/'+id+'.jpg'
     img.alt=''
     b.style.cssText='--paper:'+paper+';--ink:'+ink+';--mark:'+mark
-    b.innerHTML='<span class="row"><span><em>'+String(i+1).padStart(2,'0')+'</em>'+name+'</span><i></i></span>'
+    b.innerHTML='<span class="row"><span>'+name+'</span><i></i></span>'
     b.prepend(img)
     b.onclick=()=>{q('dialog img').src=img.src;q('dialog img').alt=name;q('dialog b').textContent=name;modal.showModal()}
     q('section').append(b)
