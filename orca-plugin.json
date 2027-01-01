@@ -2,17 +2,40 @@
   "manifestVersion": 2,
   "id": "shoreline-eight",
   "name": "Themes for Orca",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "license": "MIT",
   "engines": {
     "orca": ">=1.4.324"
   },
   "execution": "data",
-  "description": "Playful collies, neon arcades and coastal drives in 17 scenes with matching light interface colors. Set Background Opacity to 0.65 and press Enter.",
+  "description": "17 light themes for Orca Desktop 1.4.324+ (data only, no extra permissions). In Settings → Appearance, switch to Light mode, pick a Light theme, set Background Opacity to 0.65 and press Enter to show the wallpaper and keep your terminal colors.",
+  "icon": "docs/icon.png",
   "cover": {
     "path": "cover.jpg",
-    "alt": "Golden Collie, Arcade Days, Lo-Fi Room, Mecha Bay and Coast Run. Background Opacity 0.65, press Enter."
+    "alt": "A collage of 17 light wallpapers with a central reminder to set Background Opacity to 0.65 and press Enter."
   },
+  "screenshots": [
+    {
+      "path": "docs/golden.jpg",
+      "alt": "Archived Themes for Orca 1.6.1 capture showing a golden collie behind sample terminal text at 0.65 opacity.",
+      "caption": "In Settings → Appearance, switch to Light mode, then select Golden Collie under Light theme to see the meadow."
+    },
+    {
+      "path": "docs/opacity.jpg",
+      "alt": "Guide combining an archived Arcade Days terminal with enlarged crops of the older Chinese Background Opacity setting.",
+      "caption": "Set Background Opacity to 0.65 and press Enter to reveal your wallpaper behind the terminal text."
+    },
+    {
+      "path": "docs/collection.jpg",
+      "alt": "Labeled montage of all 17 wallpapers with Light mode and Light theme instructions.",
+      "caption": "Open Themes for Orca and select a scene to change the wallpaper and the app colors together."
+    },
+    {
+      "path": "docs/switch.jpg",
+      "alt": "Coast Run and Mecha Bay terminal captures side by side with steps to restore the previous theme, opacity and display mode.",
+      "caption": "Keep your terminal palette. To switch back, restore your app theme, opacity and previous mode (Light, Dark or System)."
+    }
+  ],
   "contributes": {
     "themes": [
       {
